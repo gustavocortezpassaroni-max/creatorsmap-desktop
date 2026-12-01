@@ -5,8 +5,8 @@ o editor de Reels salvando direto nas suas pastas e a legenda automática já in
 
 ## Como instalar
 
-1. Abra a [última versão](https://github.com/gustavocortezpassaroni-max/creatorsmap-desktop/releases/latest)
-   e baixe o arquivo **CreatorsMap-…-win-x64.exe**.
+1. Baixe o instalador: **[CreatorsMap-Setup.exe](https://github.com/gustavocortezpassaroni-max/creatorsmap-desktop/releases/latest/download/CreatorsMap-Setup.exe)**
+   (se o navegador perguntar, escolha **Manter**).
 2. Abra o arquivo baixado. Se aparecer **"O Windows protegeu o computador"**, clique em
    **Mais informações › Executar assim mesmo**.
 3. Siga o instalador. O atalho **Creators Map** fica na área de trabalho e no menu Iniciar.
